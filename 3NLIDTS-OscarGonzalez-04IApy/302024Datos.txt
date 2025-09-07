@@ -1,0 +1,7 @@
+Nombres: Oscar
+Apellidos: Gonzalez
+Edad: 19
+Estatura: 1.75
+Telefono: 9672123344
+Genero: Masculino
+-----------------------------
